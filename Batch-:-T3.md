@@ -1,2 +1,0 @@
-PRN - 2019BTECS00039
-Name - Vaishnavi Santosh Bhajibhakare
